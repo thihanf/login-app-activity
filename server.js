@@ -15,8 +15,8 @@ app.get("/", (req, res) => {
 });
 
 app.post("/submit", (req, res) => {
-  userName = req.body.username; // store name
-  res.redirect("/welcome"); // redirect using GET
+  userName = req.body.username;
+  res.redirect("/welcome");
 });
 
 app.get("/welcome", (req, res) => {
